@@ -1,0 +1,19 @@
+# Runtime accounts, student records, and uploaded spreadsheets are private.
+/data/
+*.csv
+*.xlsx
+*.xls
+
+# Recovery keys and generated download bundles must never be committed.
+*Recovery*Keys*
+SAARTHI_Local_2026-27_Department_Dashboard.zip
+SAARTHI_GitHub_Ready.zip
+
+# Local/editor files
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
